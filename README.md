@@ -154,7 +154,3 @@ lcd.write(byte(0));
 ## License
 
 MIT - Free for learning and modification
-
-```
-
-```
